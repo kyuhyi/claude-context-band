@@ -1,1 +1,1 @@
-{ "name": "context-band", "version": "0.1.0", "description": "입력창 위에 컨텍스트 사용량(전체·사용·남은 공간, 항목별 색 막대)을 보여 주고 매 응답 끝에 갱신", "types": "./types/index.d.ts" }
+{"name": "context-band", "version": "0.1.0", "description": "입력창 위에 컨텍스트 사용량(전체·사용·남은 공간, 항목별 색 막대)을 보여 주고 매 응답 끝에 갱신", "types": "./types/index.d.ts", "license": "MIT"}

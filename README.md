@@ -27,3 +27,7 @@ claude plugin install context-band --marketplace kyuhyi/claude-context-band
 데스크톱 앱에서 `/plugin` 이 안 되면: 입력창 옆 **+** → **Plugins** → **Add marketplace** 에 `kyuhyi/claude-context-band` → **Add plugin**.
 
 모드 기능이 있는 최신 Claude Code 가 필요합니다.
+
+## 라이선스
+
+MIT — [LICENSE](LICENSE)
