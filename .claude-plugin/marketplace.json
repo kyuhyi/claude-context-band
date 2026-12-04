@@ -1,0 +1,5 @@
+{
+  "name": "claude-context-band",
+  "owner": { "name": "kyuhyi" },
+  "plugins": [{ "name": "context-band", "source": "./" }]
+}
